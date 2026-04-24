@@ -26,6 +26,7 @@ In this repository you are going to find Awesome DevOps open source tools to use
 ## Monitoring
 
 - [Grafana AWS Dashboards](#grafana-aws-dashboards)
+- [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and CNCF project integrations across edge and cloud clusters.
 
 ## Utils
 
