@@ -26,6 +26,7 @@ In this repository you are going to find Awesome DevOps open source tools to use
 ## Monitoring
 
 - [Grafana AWS Dashboards](#grafana-aws-dashboards)
+- [SiteWatcher](#sitewatcher)
 
 ## Utils
 
@@ -105,6 +106,12 @@ Awesome ready to use on AWS services Grafana dashboards.
 
 - Link to Github: [Grafana AWS Dashboards][grafana-aws-dashboards]
 
+#### SiteWatcher
+
+Self-hosted website monitor with uptime and response-time history, TLS certificate and domain expiry checks, and public status pages.
+
+- Link to Github: [SiteWatcher][sitewatcher]
+
 #### Gitignore
 
 Awesome collection of .gitignore templates.
@@ -162,3 +169,4 @@ Awesome plugins to enhance your experience with ZSH.
 [oh-my-zsh]: https://github.com/ohmyzsh/ohmyzsh
 [zsh-autosuggestions]: [https://github.com/zsh-users/zsh-autosuggestions]
 [fzf-oh-my-zsh]: https://github.com/ohmyzsh/ohmyzsh/blob/master/plugins/fzf/fzf.plugin.zsh
+[sitewatcher]: https://github.com/NikKurkov/sitewatcher
