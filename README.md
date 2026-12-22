@@ -22,6 +22,7 @@ In this repository you are going to find Awesome DevOps open source tools to use
 ## Automation
 
 - [Atlantis](#atlantis)
+- [ZeroLog Pipeline Converter](#zerolog-pipeline-converter)
 
 ## Monitoring
 
@@ -100,6 +101,12 @@ Awesome self-hosted golang application that listens for Terraform pull request e
 
 - Link to Github: [Atlantis][atlantis]
 
+#### ZeroLog Pipeline Converter
+
+Local-first Rust/WebAssembly and CLI converter for migrating CI/CD pipelines across 12 platforms (e.g. GitHub Actions, GitLab CI, Jenkins, CircleCI, and Argo Workflows) with secret-literal redaction, DAG preview, and SARIF 2.1.0 checks.
+
+- Link to Github: [ZeroLog Pipeline Converter][zerolog-pipeline-converter]
+
 #### Grafana AWS Dashboards
 
 Awesome ready to use on AWS services Grafana dashboards.
@@ -155,6 +162,7 @@ Awesome plugins to enhance your experience with ZSH.
 [terragrunt]: https://github.com/gruntwork-io/terragrunt
 [tfswitch]: https://github.com/warrensbox/terraform-switcher
 [atlantis]: https://github.com/runatlantis/atlantis
+[zerolog-pipeline-converter]: https://github.com/ZerologCH/pipeline-converter
 [grafana-aws-dashboards]: https://github.com/monitoringartist/grafana-aws-cloudwatch-dashboards
 [gitignore]: https://github.com/github/gitignore
 [asdf]: https://github.com/asdf-vm/asdf
