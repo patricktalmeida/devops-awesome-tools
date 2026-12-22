@@ -161,5 +161,5 @@ Awesome plugins to enhance your experience with ZSH.
 [jid]: https://github.com/simeji/jid
 [fzf]: https://github.com/junegunn/fzf
 [oh-my-zsh]: https://github.com/ohmyzsh/ohmyzsh
-[zsh-autosuggestions]: [https://github.com/zsh-users/zsh-autosuggestions]
+[zsh-autosuggestions]: https://github.com/zsh-users/zsh-autosuggestions
 [fzf-oh-my-zsh]: https://github.com/ohmyzsh/ohmyzsh/blob/master/plugins/fzf/fzf.plugin.zsh
