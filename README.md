@@ -36,6 +36,7 @@ In this repository you are going to find Awesome DevOps open source tools to use
 - [FZF](#fzf)
 - [Oh My ZSH](#oh-my-zsh)
     - [Oh My ZSH - Plugins](#oh-my-zsh---plugins)
+- [Compose Check](#compose-check)
 
 
 # Tools
@@ -143,6 +144,12 @@ Awesome plugins to enhance your experience with ZSH.
 - Link to Github: [ZSH Autosuggestions][zsh-autosuggestions]
 - Link to Github: [FZF plugin][fzf-oh-my-zsh]
 
+#### Compose Check
+
+Offline CLI and Node.js checker that analyzes and compares normalized `docker compose config --format json` snapshots for review cues on persistent volumes, host paths, images, and dependencies before moving a stack.
+
+- Link to Github: [Compose Check][compose-check]
+
 > :information_source: To contribute submit a pull request!
 
 [scout-suite]: https://github.com/nccgroup/ScoutSuite
@@ -163,3 +170,4 @@ Awesome plugins to enhance your experience with ZSH.
 [oh-my-zsh]: https://github.com/ohmyzsh/ohmyzsh
 [zsh-autosuggestions]: [https://github.com/zsh-users/zsh-autosuggestions]
 [fzf-oh-my-zsh]: https://github.com/ohmyzsh/ohmyzsh/blob/master/plugins/fzf/fzf.plugin.zsh
+[compose-check]: https://github.com/motsell/compose-check
