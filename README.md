@@ -27,6 +27,7 @@ In this repository you are going to find Awesome DevOps open source tools to use
 
 - [Grafana AWS Dashboards](#grafana-aws-dashboards)
 - [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and CNCF project integrations across edge and cloud clusters.
+- [Alook](https://alook.ai/slack-alternative) - Alook (alook.ai): open-source multiplayer AI team chat for teams, clients & local agents, with local CLI agent bridging and webhook triggers for incident triage.
 
 ## Utils
 
